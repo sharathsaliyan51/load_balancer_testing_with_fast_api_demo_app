@@ -1,15 +1,18 @@
 services:
   app1:
+    image: fastapi-demo-app:latest
     build: .
     container_name: fastapi-app1
 
   app2:
+    image: fastapi-demo-app:latest
     build: .
     container_name: fastapi-app2
 
   app3:
-  build: .
-  container_name: fastapi-app3
+    image: fastapi-demo-app:latest
+    build: .
+    container_name: fastapi-app3
 
   nginx:
     image: nginx:latest
@@ -21,3 +24,4 @@ services:
     depends_on:
       - app1
       - app2
+      - app3

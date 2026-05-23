@@ -1,0 +1,7 @@
+services:
+  app:
+    image: fastapi-demo-app:latest
+    build: .
+    container_name: fastapi-app
+    ports:
+      - "8000:8000"
